@@ -3,112 +3,117 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="許閔睿的個人介紹頁，分享個人興趣與專長。">
-  <meta name="theme-color" content="#101d32">
+  <meta name="description" content="許閔睿的個人介紹頁，分享保齡球、廟會與騎車等興趣。">
+  <meta name="theme-color" content="#4b1018">
   <title>許閔睿｜個人介紹</title>
   <style>
     :root {
-      --navy: #101d32;
-      --navy-soft: #1b2d49;
-      --gold: #c7a76a;
-      --ink: #202b3b;
-      --muted: #687487;
-      --paper: #f4f6f9;
-      --white: #fff;
-      --line: #e5e9ef;
+      --wine: #4b1018;
+      --red: #8f2028;
+      --red-light: #b83a35;
+      --gold: #e5bd68;
+      --gold-light: #f7e6b7;
+      --ink: #35201b;
+      --muted: #78635a;
+      --paper: #fff8e9;
+      --cream: #fffdf6;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--paper);
+      margin: 0; color: var(--ink); background: var(--paper);
       font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
-      line-height: 1.8;
+      line-height: 1.85;
     }
     a { color: inherit; text-decoration: none; }
+    .topline { height: 7px; background: repeating-linear-gradient(90deg, var(--gold) 0 22px, var(--red) 22px 44px); }
     .site-header {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(16, 29, 50, .96);
-      color: var(--white);
-      border-bottom: 1px solid rgba(255,255,255,.1);
-      backdrop-filter: blur(10px);
+      position: sticky; top: 0; z-index: 10; color: var(--gold-light);
+      background: rgba(75,16,24,.97); border-bottom: 1px solid rgba(229,189,104,.45);
+      box-shadow: 0 5px 20px rgba(52,17,15,.16); backdrop-filter: blur(10px);
     }
     .nav {
-      width: min(1080px, calc(100% - 40px));
-      min-height: 68px; margin: auto;
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 24px;
+      width: min(1100px, calc(100% - 40px)); min-height: 68px; margin: auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
     }
-    .brand { font-size: 1rem; font-weight: 700; letter-spacing: .12em; }
-    .nav-links { display: flex; gap: 28px; font-size: .9rem; color: #dce3ed; }
-    .nav-links a:hover { color: var(--gold); }
+    .brand { font-weight: 800; letter-spacing: .12em; color: var(--gold); }
+    .nav-links { display: flex; gap: 28px; font-size: .9rem; }
+    .nav-links a:hover { color: #fff; }
     .hero {
-      color: var(--white);
-      background: linear-gradient(120deg, rgba(16,29,50,.98), rgba(27,45,73,.94));
-      position: relative; overflow: hidden;
+      position: relative; overflow: hidden; color: var(--gold-light);
+      background:
+        radial-gradient(ellipse at 50% 115%, rgba(229,189,104,.22), transparent 48%),
+        repeating-linear-gradient(135deg, transparent 0 34px, rgba(255,255,255,.025) 34px 36px),
+        linear-gradient(135deg, #3a0c13, #741923 55%, #4b1018);
+      border-bottom: 5px double var(--gold);
     }
-    .hero::after {
-      content: ""; position: absolute; width: 440px; height: 440px;
-      border: 1px solid rgba(199,167,106,.25); border-radius: 50%;
-      right: -120px; top: -180px; box-shadow: 0 0 0 42px rgba(199,167,106,.035), 0 0 0 84px rgba(199,167,106,.025);
+    .hero::before, .hero::after {
+      content: "✦"; position: absolute; color: rgba(229,189,104,.22);
+      font-size: clamp(9rem, 22vw, 19rem); line-height: 1;
     }
+    .hero::before { left: -3%; top: 12%; }
+    .hero::after { right: -3%; bottom: -8%; }
     .hero-inner {
-      width: min(1080px, calc(100% - 40px)); margin: auto;
-      min-height: 430px; padding: 88px 0;
-      display: flex; flex-direction: column; justify-content: center;
-      position: relative; z-index: 1;
+      width: min(1100px, calc(100% - 40px)); min-height: 470px; margin: auto;
+      padding: 88px 0; display: flex; flex-direction: column; justify-content: center;
+      align-items: center; text-align: center; position: relative; z-index: 1;
     }
-    .eyebrow { color: var(--gold); letter-spacing: .24em; font-size: .78rem; font-weight: 700; }
-    h1 { margin: 12px 0 8px; font-size: clamp(2.5rem, 7vw, 4.6rem); line-height: 1.2; letter-spacing: .08em; }
-    .hero-subtitle { color: #d4dce8; font-size: 1.08rem; margin: 10px 0 28px; }
-    .hero-rule { width: 64px; height: 3px; background: var(--gold); }
-    .hero-note { color: #b9c4d3; font-size: .92rem; margin-top: 22px; }
-    main { width: min(1080px, calc(100% - 40px)); margin: auto; }
-    section { padding: 76px 0; }
-    .section-heading { margin-bottom: 30px; }
-    .section-kicker { color: #9b7a42; font-size: .76rem; font-weight: 700; letter-spacing: .2em; }
-    h2 { color: var(--navy); font-size: 1.8rem; margin: 5px 0 0; letter-spacing: .06em; }
+    .eyebrow { color: var(--gold); letter-spacing: .32em; font-size: .78rem; font-weight: 800; }
+    h1 { margin: 16px 0 5px; color: #fff1c9; font-size: clamp(3rem, 9vw, 5.7rem); line-height: 1.2; letter-spacing: .16em; text-shadow: 0 5px 0 #6b1720, 0 9px 24px rgba(0,0,0,.3); }
+    .ornament { display: flex; align-items: center; gap: 14px; color: var(--gold); margin: 14px 0; }
+    .ornament::before, .ornament::after { content: ""; width: 76px; height: 1px; background: var(--gold); }
+    .hero-subtitle { margin: 4px 0 0; font-size: 1.12rem; color: #f6dfb0; letter-spacing: .08em; }
+    .hero-note { margin: 12px 0 0; color: #e7c9a4; font-size: .85rem; letter-spacing: .16em; }
+    main { width: min(1050px, calc(100% - 40px)); margin: auto; }
+    section { padding: 74px 0; }
+    .section-heading { text-align: center; margin-bottom: 30px; }
+    .section-kicker { color: var(--red-light); font-size: .75rem; font-weight: 800; letter-spacing: .24em; }
+    h2 { color: var(--wine); font-size: 1.9rem; margin: 4px 0 0; letter-spacing: .12em; }
+    .heading-flourish { color: #c28b37; letter-spacing: .45em; font-size: .9rem; margin-top: 4px; }
     .intro-card {
-      background: var(--white); border: 1px solid var(--line);
-      border-left: 4px solid var(--gold); border-radius: 8px;
-      padding: 28px 32px; box-shadow: 0 12px 32px rgba(16,29,50,.045);
-      color: #4b586a;
+      position: relative; padding: 32px 38px; border: 1px solid #e6c98e;
+      border-radius: 5px; background: var(--cream);
+      box-shadow: 0 12px 30px rgba(91,39,22,.07);
     }
-    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .intro-card::before { content: "「"; position: absolute; top: 2px; left: 14px; color: #d7b36c; font-size: 2.2rem; }
+    .intro-card p { margin: 0; color: #68534a; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .card {
-      background: var(--white); border: 1px solid var(--line); border-radius: 10px;
-      padding: 26px 24px; min-height: 190px;
-      transition: transform .2s ease, box-shadow .2s ease;
+      position: relative; overflow: hidden; min-height: 220px; padding: 28px 24px;
+      background: var(--cream); border: 1px solid #e5c98f; border-radius: 5px;
+      box-shadow: 0 8px 22px rgba(91,39,22,.06); transition: transform .2s ease, box-shadow .2s ease;
     }
-    .card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(16,29,50,.08); }
-    .card-number { color: var(--gold); font-size: .78rem; font-weight: 700; letter-spacing: .12em; }
-    .card h3 { color: var(--navy); font-size: 1.18rem; margin: 12px 0 8px; }
-    .card p { color: var(--muted); margin: 0; font-size: .92rem; }
+    .card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, var(--red), var(--gold), var(--red)); }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 15px 28px rgba(91,39,22,.12); }
+    .card-symbol { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; color: var(--gold-light); background: var(--red); font-size: 1.35rem; border: 2px solid var(--gold); }
+    .card-number { margin-top: 16px; color: #a77a35; font-size: .72rem; font-weight: 800; letter-spacing: .16em; }
+    .card h3 { color: var(--wine); font-size: 1.2rem; margin: 3px 0 7px; }
+    .card p { margin: 0; color: var(--muted); font-size: .92rem; }
     .strength {
-      background: var(--navy); color: var(--white); border-radius: 10px;
-      padding: 34px 36px; display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      padding: 34px 38px; color: var(--gold-light); background: linear-gradient(120deg, #4b1018, #79202a);
+      border: 2px solid var(--gold); outline: 1px solid #a97732; outline-offset: 5px;
     }
-    .strength h3 { margin: 0 0 6px; font-size: 1.35rem; }
-    .strength p { margin: 0; color: #c6d0de; }
-    .strength-mark { color: var(--gold); font-size: 2.5rem; font-weight: 300; }
-    footer { background: #0b1525; color: #aeb9c8; text-align: center; padding: 26px 20px; font-size: .82rem; }
-    footer strong { color: var(--gold); font-weight: 600; }
+    .strength h3 { margin: 0 0 6px; color: #ffedc4; font-size: 1.4rem; }
+    .strength p { margin: 0; color: #ead2b5; }
+    .strength-mark { color: var(--gold); font-size: 3.3rem; font-family: serif; }
+    footer { margin-top: 12px; padding: 28px 20px; text-align: center; color: #e9d5b1; background: #350b11; border-top: 4px double var(--gold); font-size: .84rem; }
+    footer strong { color: var(--gold); }
     @media (max-width: 700px) {
       .nav { min-height: 62px; }
       .nav-links { gap: 14px; font-size: .82rem; }
-      .hero-inner { min-height: 360px; padding: 70px 0; }
+      .hero-inner { min-height: 390px; padding: 70px 0; }
       section { padding: 56px 0; }
       .cards { grid-template-columns: 1fr; }
       .card { min-height: auto; }
       .strength { padding: 26px; }
     }
     @media (max-width: 420px) {
-      .nav { width: calc(100% - 28px); gap: 10px; }
-      .brand { font-size: .88rem; }
-      .nav-links { gap: 10px; font-size: .76rem; }
+      .nav { width: calc(100% - 24px); gap: 8px; }
+      .brand { font-size: .84rem; letter-spacing: .04em; }
+      .nav-links { gap: 9px; font-size: .75rem; }
       main, .hero-inner { width: calc(100% - 32px); }
-      .intro-card { padding: 22px; }
+      .intro-card { padding: 26px 22px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -117,9 +122,10 @@
   </style>
 </head>
 <body>
+  <div class="topline" aria-hidden="true"></div>
   <header class="site-header">
     <nav class="nav" aria-label="主要導覽">
-      <a class="brand" href="#top">H.M.R.｜個人介紹</a>
+      <a class="brand" href="#top">許閔睿｜個人介紹</a>
       <div class="nav-links">
         <a href="#about">關於我</a>
         <a href="#interests">興趣</a>
@@ -132,9 +138,9 @@
     <div class="hero-inner">
       <div class="eyebrow">PERSONAL PROFILE</div>
       <h1>許閔睿</h1>
-      <div class="hero-rule"></div>
-      <p class="hero-subtitle">保持熱情，探索生活中的每一種可能。</p>
-      <p class="hero-note">個人介紹｜興趣與專長</p>
+      <div class="ornament" aria-hidden="true">✦ 歡迎蒞臨 ✦</div>
+      <p class="hero-subtitle">熱愛生活，感受傳統文化的魅力。</p>
+      <p class="hero-note">個人介紹・興趣與專長</p>
     </div>
   </div>
 
@@ -143,9 +149,10 @@
       <div class="section-heading">
         <div class="section-kicker">ABOUT ME</div>
         <h2>關於我</h2>
+        <div class="heading-flourish" aria-hidden="true">── ✦ ──</div>
       </div>
       <div class="intro-card">
-        <p>你好，我是許閔睿。平時喜歡透過不同活動體驗生活，從保齡球的專注、廟會文化的熱鬧，到騎車時欣賞沿途風景，都能讓生活增添不同的樂趣。期許自己持續學習、累積經驗，並以認真的態度面對每一件事。</p>
+        <p>你好，我是許閔睿。平時喜歡打保齡球、欣賞廟會活動，也喜歡騎車探索不同的地方。廟會熱鬧的氛圍與傳統文化特色，總能帶給我深刻的印象。希望持續保持好奇心，體驗生活中的各種精彩。</p>
       </div>
     </section>
 
@@ -153,22 +160,26 @@
       <div class="section-heading">
         <div class="section-kicker">MY INTERESTS</div>
         <h2>興趣愛好</h2>
+        <div class="heading-flourish" aria-hidden="true">── ✦ ──</div>
       </div>
       <div class="cards">
         <article class="card">
+          <div class="card-symbol" aria-hidden="true">●</div>
           <div class="card-number">01 / SPORT</div>
           <h3>打保齡球</h3>
           <p>享受瞄準與投球的過程，在每一次練習中累積經驗。</p>
         </article>
         <article class="card">
+          <div class="card-symbol" aria-hidden="true">燈</div>
           <div class="card-number">02 / CULTURE</div>
           <h3>看廟會</h3>
-          <p>喜歡廟會活動熱鬧的氣氛，也欣賞傳統文化的特色。</p>
+          <p>喜歡廟會熱鬧的氣氛，也欣賞傳統信仰與民俗文化。</p>
         </article>
         <article class="card">
+          <div class="card-symbol" aria-hidden="true">行</div>
           <div class="card-number">03 / RIDING</div>
           <h3>騎車</h3>
-          <p>享受騎車出遊的自在，沿途看看風景、感受生活。</p>
+          <p>享受出門騎車的自在，沿途欣賞風景、感受生活。</p>
         </article>
       </div>
     </section>
@@ -177,19 +188,18 @@
       <div class="section-heading">
         <div class="section-kicker">MY STRENGTH</div>
         <h2>個人專長</h2>
+        <div class="heading-flourish" aria-hidden="true">── ✦ ──</div>
       </div>
       <div class="strength">
         <div>
-          <h3>睡覺｜充分休息</h3>
-          <p>懂得安排休息時間，養足精神，以更好的狀態迎接每一天。</p>
+          <h3>睡覺｜休息充電</h3>
+          <p>懂得安排休息時間，養足精神，以良好的狀態迎接每一天。</p>
         </div>
-        <div class="strength-mark" aria-hidden="true">休</div>
+        <div class="strength-mark" aria-hidden="true">安</div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <strong>許閔睿</strong> · PERSONAL PROFILE
-  </footer>
+  <footer><strong>許閔睿</strong> · PERSONAL PROFILE</footer>
 </body>
 </html>
