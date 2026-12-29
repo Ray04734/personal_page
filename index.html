@@ -55,11 +55,30 @@
     .hero::after { right: -3%; bottom: -8%; }
     .hero-inner {
       width: min(1100px, calc(100% - 40px)); min-height: 470px; margin: auto;
-      padding: 88px 0; display: flex; flex-direction: column; justify-content: center;
+      padding: 70px 0; display: flex; flex-direction: column; justify-content: center;
       align-items: center; text-align: center; position: relative; z-index: 1;
     }
     .eyebrow { color: var(--gold); letter-spacing: .32em; font-size: .78rem; font-weight: 800; }
-    h1 { margin: 16px 0 5px; color: #fff1c9; font-size: clamp(3rem, 9vw, 5.7rem); line-height: 1.2; letter-spacing: .16em; text-shadow: 0 5px 0 #6b1720, 0 9px 24px rgba(0,0,0,.3); }
+    .hero-profile { display: flex; align-items: center; justify-content: center; gap: clamp(20px, 4vw, 48px); margin: 12px 0 4px; }
+    h1 { margin: 0; color: #fff1c9; font-size: clamp(3rem, 9vw, 5.7rem); line-height: 1.2; letter-spacing: .16em; text-shadow: 0 5px 0 #6b1720, 0 9px 24px rgba(0,0,0,.3); }
+    .sun-frame {
+      position: relative; isolation: isolate; flex: 0 0 auto;
+      width: clamp(142px, 20vw, 190px); aspect-ratio: 1;
+      display: grid; place-items: center; border-radius: 50%;
+      background: repeating-conic-gradient(from 0deg, #f8dfa0 0deg 7deg, #bd842d 7deg 11deg, #f8dfa0 11deg 15deg);
+      filter: drop-shadow(0 7px 12px rgba(0,0,0,.28));
+    }
+    .sun-frame::before {
+      content: ""; position: absolute; z-index: -1; inset: 10px;
+      border-radius: 50%; background: radial-gradient(circle, #fff1c9, #d99d3f);
+      border: 2px solid #fff0c2;
+    }
+    .sun-frame img {
+      display: block; width: 76%; height: 76%; object-fit: cover;
+      border-radius: 50%; border: 4px solid #fff0c2;
+      box-shadow: 0 0 0 3px #9b5420, 0 4px 12px rgba(50,12,10,.35);
+      background: #ead4a4;
+    }
     .ornament { display: flex; align-items: center; gap: 14px; color: var(--gold); margin: 14px 0; }
     .ornament::before, .ornament::after { content: ""; width: 76px; height: 1px; background: var(--gold); }
     .hero-subtitle { margin: 4px 0 0; font-size: 1.12rem; color: #f6dfb0; letter-spacing: .08em; }
@@ -102,7 +121,10 @@
     @media (max-width: 700px) {
       .nav { min-height: 62px; }
       .nav-links { gap: 14px; font-size: .82rem; }
-      .hero-inner { min-height: 390px; padding: 70px 0; }
+      .hero-inner { min-height: 390px; padding: 60px 0; }
+      .hero-profile { gap: 18px; }
+      .sun-frame { width: clamp(112px, 30vw, 150px); }
+      h1 { font-size: clamp(2.5rem, 9vw, 4rem); letter-spacing: .1em; }
       section { padding: 56px 0; }
       .cards { grid-template-columns: 1fr; }
       .card { min-height: auto; }
@@ -114,6 +136,9 @@
       .nav-links { gap: 9px; font-size: .75rem; }
       main, .hero-inner { width: calc(100% - 32px); }
       .intro-card { padding: 26px 22px; }
+      .hero-profile { gap: 12px; }
+      .sun-frame { width: 104px; }
+      h1 { font-size: 2.35rem; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -137,7 +162,12 @@
   <div class="hero" id="top">
     <div class="hero-inner">
       <div class="eyebrow">PERSONAL PROFILE</div>
-      <h1>許閔睿</h1>
+      <div class="hero-profile">
+        <h1>許閔睿</h1>
+        <div class="sun-frame">
+          <img src="IMG_0514.HEIC" alt="許閔睿的個人照片">
+        </div>
+      </div>
       <div class="ornament" aria-hidden="true">✦ 歡迎蒞臨 ✦</div>
       <p class="hero-subtitle">熱愛生活，感受傳統文化的魅力。</p>
       <p class="hero-note">個人介紹・興趣與專長</p>
