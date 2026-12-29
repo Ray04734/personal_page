@@ -37,6 +37,26 @@
     .ornament::before, .ornament::after { content: ""; width: 76px; height: 1px; background: var(--gold); }
     .hero-subtitle { margin: 4px 0 0; font-size: 1.12rem; color: #f6dfb0; letter-spacing: .08em; }
     .hero-note { margin: 12px 0 0; color: #e7c9a4; font-size: .85rem; letter-spacing: .16em; }
+    .hero-slogan {
+      display: inline-block; margin: 30px 0 0; padding: 12px 24px;
+      color: #fff0c2; background: linear-gradient(135deg, #8f2028, #5a1019);
+      border: 1px solid var(--gold); border-radius: 4px;
+      font-size: clamp(1.05rem, 2.8vw, 1.55rem); font-weight: 900;
+      letter-spacing: .12em; text-shadow: 1px 1px 0 #6b1720;
+      transform-origin: top right;
+      animation: shadow-pop-tr 0.6s cubic-bezier(.47, 0, .745, .715) both;
+    }
+    @keyframes shadow-pop-tr {
+      0% {
+        transform: translateX(0) translateY(0);
+        box-shadow: 0 0 0 0 rgba(229,189,104,0);
+      }
+      100% {
+        transform: translateX(-8px) translateY(8px);
+        box-shadow: 8px -8px 0 -1px #e5bd68, 8px -8px 0 0 #8f2028,
+                    16px -16px 0 -1px #e5bd68, 16px -16px 0 0 #8f2028;
+      }
+    }
     main { width: min(1050px, calc(100% - 40px)); margin: auto; }
     section { padding: 74px 0; }
     .section-heading { text-align: center; margin-bottom: 30px; }
@@ -92,6 +112,7 @@
       <div class="ornament" aria-hidden="true">✦ 歡迎蒞臨 ✦</div>
       <p class="hero-subtitle">熱愛生活，感受傳統文化的魅力。</p>
       <p class="hero-note">個人介紹・興趣與專長</p>
+      <p class="hero-slogan">人無橫財不富，馬無夜草不肥</p>
     </div>
   </div>
   <main>
